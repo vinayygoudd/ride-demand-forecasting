@@ -1,0 +1,24 @@
+
+MODEL COMPARISON — RIDE DEMAND FORECASTING
+============================================
+
+Linear Regression (Baseline)
+  MAE  : 769.2314
+  RMSE : 1146.3843
+
+Random Forest (n_estimators=100, max_depth=12)
+  MAE  : 264.8203
+  RMSE : 654.6162
+
+Winner: Random Forest
+Reason: Random Forest captures non-linear interactions between
+        hour, weekday, and location that Linear Regression cannot.
+
+Feature Importance (Random Forest):
+         feature  importance
+           month    0.388322
+location_encoded    0.336275
+            hour    0.215682
+         weekday    0.048856
+      is_weekend    0.010864
+    

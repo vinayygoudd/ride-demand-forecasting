@@ -1,0 +1,29 @@
+
+RIDE DEMAND EDA — KEY INSIGHTS
+================================
+
+1. PEAK HOUR
+   - Peak demand: 18:00  with 1,229,189 total rides
+   - Lowest demand: 4:00 with 222,304 rides
+   - Clear AM rush (7–9 AM) and PM rush (5–8 PM) pattern
+
+2. WEEKDAY vs WEEKEND
+   - Weekend demand is 3.0% higher than weekday average
+   - Weekday avg: 653.26 rides/hour-slot
+   - Weekend avg: 672.90 rides/hour-slot
+
+3. LOCATION
+   - Manhattan dominates with the highest volume
+   - Brooklyn is the second largest market
+   - Staten Island shows the least demand
+
+4. RUSH HOUR COMPARISON
+   - Morning rush (7–9 AM) : 2,080,610 rides
+   - Evening rush (5–8 PM) : 4,731,645 rides
+   - Evening rush is stronger
+
+BUSINESS IMPLICATION:
+- Dynamic pricing should trigger hardest during 5–8 PM on weekdays
+- Manhattan needs the most driver supply at all times
+- Off-peak windows (2–5 AM) present opportunity for discounted rides
+    
